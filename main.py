@@ -1,8 +1,19 @@
-navn = input("kva er namnet/kalenavnet ditt? ")
-spill = input(f"heisan, {navn} kva er favorittspelet ditt? ")
+try:
+    poeng = int(input("skriv inn poengsumen din: "))
+except ValueError:
+    print("Du må skrive inn et heltall mellom 0 og 100.")
 
-print(f"navn {navn}")
-print(f"favorittspill {spill}")
-
-alder = int(input("hvor gammel er du? "))
-print(f"om 5 år er du {alder + 5}")
+if poeng < 0 or poeng > 100:
+    print("Ugyldig poengsum")
+elif poeng < 35:
+    print("Karakter: 1")
+elif poeng < 50:
+    print("Karakter: 2")
+elif poeng < 65:
+    print("Karakter: 3")
+elif poeng < 80:
+    print("Karakter: 4")
+elif poeng < 90:
+    print("Karakter: 5")
+else:
+    print("Karakter: 6")
