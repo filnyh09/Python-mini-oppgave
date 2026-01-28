@@ -1,19 +1,15 @@
-try:
-    poeng = int(input("skriv inn poengsumen din: "))
-except ValueError:
-    print("Du må skrive inn et heltall mellom 0 og 100.")
+import random
+tall = int(random.randint(1, 10))
 
-if poeng < 0 or poeng > 100:
-    print("Ugyldig poengsum")
-elif poeng < 35:
-    print("Karakter: 1")
-elif poeng < 50:
-    print("Karakter: 2")
-elif poeng < 65:
-    print("Karakter: 3")
-elif poeng < 80:
-    print("Karakter: 4")
-elif poeng < 90:
-    print("Karakter: 5")
-else:
-    print("Karakter: 6")
+print("jett vilke tall jeg tenker på mellom 1 og 10")
+for i in range(7):
+    gjett = int(input(f"forsøk {i + 1}: "))
+    if i == 6 and gjett != tall:
+        print(f"Game over")
+    elif gjett < tall:
+        print("for lavt")
+    elif gjett > tall:
+        print("for høyt")
+    else:
+        print(f"grattis! du gjettet riktig på {i + 1} forsøk")
+        break
