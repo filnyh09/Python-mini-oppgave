@@ -1,15 +1,13 @@
-import random
-tall = int(random.randint(1, 10))
+Forbute_ord = ["and", "gås", "kyling"]
+text = input("skriv en text: ")
+text_lista = text.split()
+send = bool(True)
 
-print("jett vilke tall jeg tenker på mellom 1 og 10")
-for i in range(7):
-    gjett = int(input(f"forsøk {i + 1}: "))
-    if i == 6 and gjett != tall:
-        print(f"Game over")
-    elif gjett < tall:
-        print("for lavt")
-    elif gjett > tall:
-        print("for høyt")
-    else:
-        print(f"grattis! du gjettet riktig på {i + 1} forsøk")
+for item in text_lista:
+    if item.lower().strip() in Forbute_ord:
+        send = bool(False)
         break
+if send:
+    print("Melding sendt")
+else:
+    print("Melding stoppet")
