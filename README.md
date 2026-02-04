@@ -1,0 +1,1 @@
+Jeg kan ikkje huske så mange spesefike eksempler på feil, men jeg sleit litt med å forstå class som jeg fant ut av med å se tilbake på python-intro repoet på git.
